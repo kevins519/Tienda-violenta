@@ -8,3 +8,4 @@ admin | mauricioestiven | Mauricio Ruiz
 admin | Aplicaciones | Aplicaciones Company
 admin | mateoguaman | Mateo Guaman
 admin | danielnunez1225 | Daniel el Tecnológico 
+superadmin | Tejar.mrsyk | Tejar.mrsyk
