@@ -8,3 +8,4 @@ admin | mauricioestiven | Mauricio Ruiz
 superadmin | Aplicaciones | Aplicaciones Company
 admin | mateoguaman | Mateo Guaman
 admin | danielnunez1225 | Daniel el Tecnológico 
+superadmin | cd7b4bd0 | Galaxy a10s 
