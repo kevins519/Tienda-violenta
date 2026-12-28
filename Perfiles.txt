@@ -8,4 +8,4 @@ admin | mauricioestiven | Mauricio Ruiz
 superadmin | Aplicaciones | Aplicaciones Company
 admin | mateoguaman | Mateo Guaman
 admin | danielnunez1225 | Daniel el Tecnológico 
-creador | especial:esp17984164203207 | El Tecnológico del futuro
+creador | especial:esp17984178164824 | El Tecnológico del futuro
