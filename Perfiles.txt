@@ -9,3 +9,4 @@ superadmin | Aplicaciones | Aplicaciones Company
 admin | mateoguaman | Mateo Guaman
 admin | danielnunez1225 | Daniel el Tecnológico 
 admin | especial:esp17984188176293 | El Tecnológico del futuro
+admin | especial:esp17984196185614 | Prueba
